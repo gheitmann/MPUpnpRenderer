@@ -1,0 +1,29 @@
+{
+  "name": "MP Upnp Renderer",
+  "id": "a8f75f92-e820-4d55-a56d-f032f3b5ddc0",
+  "version": [
+    2,
+    2,
+    0,
+    999
+  ],
+  "author": "Team-Mediaportal; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/MPUpnpRenderer",
+  "forum_page": "https://forum.team-mediaportal.com/threads/mp-upnp-renderer.109040/",
+  "description": "UPnP/DLNA renderer plugin for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "dist/UPNP_RendererPlugin.dll",
+      "dest": "%Plugins%\\Windows\\UPNP_RendererPlugin.dll"
+    },
+    {
+      "local": "dist/UPnP.dll",
+      "dest": "%Plugins%\\Windows\\UPnP.dll"
+    },
+    {
+      "local": "skin/Titan/MyUPNP_Renderer.xml",
+      "dest": "%Skin%\\Titan\\MyUPNP_Renderer.xml"
+    }
+  ]
+}
