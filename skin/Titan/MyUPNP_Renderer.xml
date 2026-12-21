@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>45645698</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX><posY>0</posY><width>1920</width><height>1080</height>
+      <texture>background.png</texture>
+    </control>
+    <control>
+      <description>title</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>60</posX><posY>48</posY><width>1200</width><height>60</height>
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+      <label>UPNP Renderer</label>
+    </control>
+    <control>
+      <description>status</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>60</posX><posY>150</posY><width>1800</width><height>600</height>
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+      <label>UPnP/DLNA renderer active</label>
+    </control>
+    <control>
+      <description>close</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>1600</posX><posY>988</posY><width>240</width><height>60</height>
+      <font>font13</font>
+      <label>Close</label>
+      <onleft>2</onleft><onright>2</onright>
+      <onclick>50</onclick>
+    </control>
+  </controls>
+</window>

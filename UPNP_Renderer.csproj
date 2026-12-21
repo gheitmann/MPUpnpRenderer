@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CD8AEF03-50BB-42CC-B3B4-BE28DFF7CFB2}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>UPNP_RendererPlugin</RootNamespace>
+    <AssemblyName>UPNP_RendererPlugin</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType><Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath><DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport><WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Utils"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Core"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Dialogs"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Utils"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UPnP"><HintPath>References\UPnP.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="System" /><Reference Include="System.Data" /><Reference Include="System.Drawing" /><Reference Include="System.Windows.Forms" /><Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DvAVTransport.cs" />
+    <Compile Include="DvConnectionManager.cs" />
+    <Compile Include="DvRenderingControl.cs" />
+    <Compile Include="UPNP_RendererPlugin.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="mp.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
