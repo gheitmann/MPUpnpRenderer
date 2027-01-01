@@ -1,5 +1,13 @@
 # MP Upnp Renderer 2.2.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/mp-upnp-renderer/
+- Original author(s): hierl_w, Team MediaPortal
+- Licence: No standalone licence file was found; the original source headers name Team MediaPortal / Mediaportal-Plugin-Team authors and all rights remain with them.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Port of the `UPNP Renderer` plugin (SourceForge `mp-plugins` / Google Code `mp-upnp-renderer`) to MediaPortal 1.39 / .NET 4.7.2.
 
 ## Status
